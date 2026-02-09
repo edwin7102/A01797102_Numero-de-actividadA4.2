@@ -1,0 +1,8 @@
+Número de datos:	1977
+Media:	250.7840161861406
+Mediana:	247
+Moda:	230
+Desviación:	144.2077946713822
+Varianza:	20795.88804398353
+
+Tiempo de ejecución: 0.022730 segundos

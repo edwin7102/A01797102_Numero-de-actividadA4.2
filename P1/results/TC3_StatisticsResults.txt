@@ -1,0 +1,8 @@
+Número de datos:	12624
+Media:	249.77621989860583
+Mediana:	249.0
+Moda:	94
+Desviación:	145.32360576940644
+Varianza:	21118.950393821862
+
+Tiempo de ejecución: 0.167276 segundos

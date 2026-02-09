@@ -1,0 +1,8 @@
+Número de datos	12767
+Media	2.474673954997149e+20
+Mediana	2.4664097307429e+20
+Moda	Amodal
+Desviación	1.4461131060123312e+20
+Varianza	2.091243115380632e+40
+
+Tiempo de ejecución: 9.238523 segundos

@@ -1,0 +1,8 @@
+Número de datos:	400
+Media:	242.32
+Mediana:	239.5
+Moda:	170, 393
+Desviación:	145.44002062361477
+Varianza:	21152.79959899749
+
+Tiempo de ejecución: 0.002757 segundos
